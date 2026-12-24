@@ -1,2 +1,2 @@
 # Lazarus-Dekstop-Widget-Windhawk
-Custumo dee
+Custumo dekstop widgets for windows using winhawk
