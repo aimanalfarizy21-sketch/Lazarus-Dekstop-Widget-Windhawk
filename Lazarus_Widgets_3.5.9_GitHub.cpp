@@ -4,7 +4,7 @@
 // @name            Lazarus Desktop Widgets
 // @version         3.5.9
 // @author          Lazarus
-// @github          https://github.com/USERNAME
+// @github          https://github.com/aimanalfarizy21-sketch
 // @include         explorer.exe
 // @compilerOptions -lgdiplus -lgdi32 -luser32 -lshell32 -lole32 -ladvapi32
 // ==/WindhawkMod==
