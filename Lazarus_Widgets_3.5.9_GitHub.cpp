@@ -1,9 +1,10 @@
 ﻿// ==WindhawkMod==
+
 // @id              lazarus-desktop-widgets
 // @name            Lazarus Desktop Widgets
-// @description     Wallpaper-blurred glass desktop widgets
 // @version         3.5.9
 // @author          Lazarus
+// @github          https://github.com/USERNAME
 // @include         explorer.exe
 // @compilerOptions -lgdiplus -lgdi32 -luser32 -lshell32 -lole32 -ladvapi32
 // ==/WindhawkMod==
